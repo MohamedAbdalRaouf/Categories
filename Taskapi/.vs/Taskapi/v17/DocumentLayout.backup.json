@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Depi\\tasks\\api\\Taskapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|d:\\depi\\tasks\\api\\taskapi\\blog.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|solutionrelative:blog.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8151512F-5FCB-4737-9848-6076F1A31344}|Blog.Infrastructure\\Blog.Infrastructure.csproj|d:\\depi\\tasks\\api\\taskapi\\blog.infrastructure\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8151512F-5FCB-4737-9848-6076F1A31344}|Blog.Infrastructure\\Blog.Infrastructure.csproj|solutionrelative:blog.infrastructure\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|d:\\depi\\tasks\\api\\taskapi\\blog.apis\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|solutionrelative:blog.apis\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|d:\\depi\\tasks\\api\\taskapi\\blog.apis\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|solutionrelative:blog.apis\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|d:\\depi\\tasks\\api\\taskapi\\blog.apis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A89FABBB-AB21-4088-9864-AF5BB52005DC}|Blog.APIs\\Blog.APIs.csproj|solutionrelative:blog.apis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\Program.cs",
+              "RelativeDocumentMoniker": "Blog.APIs\\Program.cs",
+              "ToolTip": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\Program.cs*",
+              "RelativeToolTip": "Blog.APIs\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T21:04:54.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Blog.APIs\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Blog.APIs\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-14T20:59:13.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Blog.APIs\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Blog.APIs\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:54:32.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.Infrastructure\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Blog.Infrastructure\\Services\\CategoryService.cs",
+              "ToolTip": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.Infrastructure\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Blog.Infrastructure\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:52:58.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\appsettings.json",
+              "RelativeDocumentMoniker": "Blog.APIs\\appsettings.json",
+              "ToolTip": "D:\\Depi\\tasks\\api\\Taskapi\\Blog.APIs\\appsettings.json",
+              "RelativeToolTip": "Blog.APIs\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T22:34:01.725Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
